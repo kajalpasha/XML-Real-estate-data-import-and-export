@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="5.0.0" method="upgrade">
+	<name>Gh4u OS Import</name>
+	<author>Gh4u, Nasim</author>
+	<creationDate>15.10.2016</creationDate>
+	<copyright>(C) 2016 Gh4u.</copyright>
+	<license>Commons GNU GPL</license>
+	<authorEmail>nasimkajal@gmail.com</authorEmail>
+	<authorUrl>http://gohost4u.co.uk/</authorUrl>
+	<version>5.1.0</version>
+	
+	<description>
+		<![CDATA[
+			<br />
+			<table>
+				<tr>
+					<td class="sectionname" valign="top">Gh4u Os Import component allows you to Import properties from Kyero XML Feed into OS Property.</td>
+				</tr>
+			</table>
+		]]>
+	</description>
+	<scriptfile>install.gh4uosimport.php</scriptfile>
+	<install>
+		<sql><file driver="mysql" charset="utf8">sql/install.gh4uosimport.sql</file></sql>
+	</install>
+	<uninstall>
+		<sql><file driver="mysql" charset="utf8">sql/uninstall.gh4uosimport.sql</file></sql>
+	</uninstall>
+	
+	<languages></languages>
+	
+	<files folder="component">
+		<filename>crons.php</filename>
+		<filename>gh4uosimport.php</filename>
+		<filename>index.html</filename>
+	</files>
+	
+	<administration>
+		<menu img="components/com_gh4uosimport/asset/images/import.png">COM_GH4U_OSIMPORT</menu>
+		<submenu>
+			<menu img="" link="option=com_gh4uosimport&amp;task=crons_default">COM_GH4U_OSIMPORT_CRON_LIST</menu>
+			<menu img="" link="option=com_gh4uosimport">COM_GH4U_OSIMPORT_IMPORT_LOG</menu>
+			<menu img="" link="option=com_gh4uosimport&amp;task=crons_maps">COM_GH4U_OSIMPORT_MAP_TYPES</menu>
+			<menu img="" link="option=com_gh4uosimport&amp;task=scmap_list">COM_GH4U_OSIMPORT_MAP_SC</menu>
+			<menu img="" link="option=com_gh4uosimport&amp;task=crons_run">COM_GH4U_OSIMPORT_RUN_XML</menu>
+			<menu img="" link="option=com_gh4uosimport&amp;task=crons_history">COM_GH4U_OSIMPORT_FEED_LOG</menu>
+			<menu img="" link="option=com_gh4uosimport&amp;task=export_default">COM_GH4U_OSIMPORT_EXPORT_SETTING</menu>
+			<menu img="" link="option=com_gh4uosimport&amp;task=remote_settings">COM_GH4U_OSIMPORT_RIGHTMOVE_SETTING</menu>
+			<menu img="" link="option=com_gh4uosimport&amp;task=remote_rightmove">COM_GH4U_OSIMPORT_RIGHTMOVE_ACTIONS</menu>
+		</submenu>
+		
+		<languages folder="admin">
+			<language tag="en-GB">languages/en-GB/en-GB.com_gh4uosimport.ini</language>
+			<language tag="en-GB">languages/en-GB/en-GB.com_gh4uosimport.sys.ini</language>
+		</languages>
+		
+		<files folder="admin"> 
+			<folder>classes</folder>
+			<folder>asset</folder>
+			<folder>tables</folder>
+			<folder>sql</folder>
+			<filename>index.html</filename>
+			<filename>gh4uosimport.php</filename>
+		</files>
+	</administration>
+</extension>

@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS `#__gh4u_import`;
+DROP TABLE IF EXISTS `#__gh4u_agent`;
+DROP TABLE IF EXISTS `#__gh4u_photos`;
+DROP TABLE IF EXISTS `#__gh4u_properties`;
+DROP TABLE IF EXISTS `#__gh4u_cron_properties`;
+DROP TABLE IF EXISTS `#__gh4u_crons`;
+DROP TABLE IF EXISTS `#__gh4u_feeds_log`;
+DROP TABLE IF EXISTS `#__gh4u_cron_photos`;DROP TABLE IF EXISTS `#__gh4u_config_export`;DROP TABLE IF EXISTS `#__gh4u_maps`;DROP TABLE IF EXISTS `#__gh4u_rightmove_setting`;DROP TABLE IF EXISTS `#__gh4u_scmaps`;
